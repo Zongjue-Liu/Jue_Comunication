@@ -1,0 +1,46 @@
+<?xml version="1.0"?>                                                                 
+<package format="3">                                                                 
+    <!-- 包名，必须和文件夹名一致 -->                                                  
+    <name>nhs_sentry_serial</name>                                                     
+                                                                                       
+    <!-- 当前包版本，前期随便用 0.0.1 即可 -->                                         
+    <version>0.0.1</version>                                                           
+                                                                                       
+    <!-- 包描述，说明这个包是干什么的 -->                                              
+    <description>NHS sentry serial communication package</description>                 
+                                                                                       
+    <!-- 维护者信息，暂时写 todo 也可以 -->                                            
+    <maintainer email="2215873441@qq.com">Zongjue-Liu</maintainer>                             
+                                                                                       
+    <!-- 开源协议 -->                                                                  
+    <license>Apache-2.0</license>                                                      
+                                                                                       
+    <!-- ROS2 CMake 构建工具 -->                                                       
+    <buildtool_depend>ament_cmake</buildtool_depend>                                   
+                                                                                       
+    <!-- ROS2 C++ 节点依赖 -->                                                         
+    <depend>rclcpp</depend>                                                            
+                                                                                       
+    <!-- std_msgs/msg/Int8，用于 /manual/sentry_posture -->                            
+    <depend>std_msgs</depend>                                                          
+                                                                                       
+    <!-- sensor_msgs/msg/Imu 和 sensor_msgs/msg/JointState -->                         
+    <depend>sensor_msgs</depend>                                                       
+                                                                                       
+    <!-- geometry_msgs/msg/Twist，用于 /cmd_vel -->                                    
+    <depend>geometry_msgs</depend>                                                     
+                                                                                       
+    <!-- 欧拉角转四元数 -->                                                            
+    <depend>tf2</depend>                                                               
+    <depend>tf2_geometry_msgs</depend>                                                 
+    <depend>ament_index_python</depend>
+                                                                                       
+    <!-- ROS2 串口驱动库 -->                                                           
+    <depend>serial_driver</depend>                                                     
+                                                                                       
+    <!-- 声明这个包使用 ament_cmake 构建 -->                                           
+    <export>                                                                           
+      <build_type>ament_cmake</build_type>                                             
+    </export>                                                                          
+</package>                                                                           
+              

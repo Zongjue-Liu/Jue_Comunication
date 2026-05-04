@@ -1,0 +1,6 @@
+nhs_sentry_serial_node:
+  ros__parameters:
+    device_name: "/dev/ttyUSB0"
+    baud_rate: 115200
+    target_address: 3
+    gimbal_ctrl_mode: 0
